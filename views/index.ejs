@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <link rel="stylesheet" href="css/style.css ">
+    <script src="https://kit.fontawesome.com/3dfea20918.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><%= name.fName %></h1>
+             <p class="student"><%= name.age %></p>
+             <hr width="795">
+
+              <div class="image-container">
+         <div class="cv-image">
+             <img src="images/1.jpeg" alt="Myself">
+
+             <div class="lines-action">
+                <hr width="150" color="#2563EB">
+            <hr width="795">
+             </div>
+
+            </div> 
+
+                </div>
+         
+        
+
+
+             
+            
+        </header> 
+
+
+
+        <section class="main">
+            <div class="haridus"> 
+                <h2 class="main-title">Haridus</h2>
+                
+                <ul class="haridus-list">
+                    <% name.education.forEach(kool => { %>
+                <li><%= kool %></li>
+            <% }) %>
+                </ul>
+
+                <hr width="795">
+
+             </div>
+
+             <div class="tookogemus">
+                <h2 class="main-title">Töökogemus</h2>
+
+                <div class="hotell">
+                    <h3 class="places-title">01/Hotell</h3>
+                    <ul class="tookegemus-places-list1">
+                        <li>Hotell - tubade koristamine, voodipesu vahetamine (2025)</li>
+
+                    </ul>
+
+
+                </div>
+
+                <div class="transfer">
+                    <h3 class="places-title">02/Transfer</h3>
+                    <ul class="tookogemus-punkt-list2">
+                        <li>Transfer - teenindusvaldkond (2026)</li>
+
+                    </ul>
+
+                </div>
+                
+                <hr width="795">
+
+             </div>
+
+             <div class="lisakompetentsid-ja-kvalifikatsioonid">
+                 <h2 class="main-title">Lisakompetentsid ja kvalifikatsioonid</h2>
+                 <hr width="150" color="#2563EB">
+ 
+                 <ul class="lisakompetentsid-kvalifikatsioonid">
+                    <% name.language.forEach(kompetents => { %>
+        <li><%= kompetents %></li>
+    <% }) %>
+
+                 </ul>
+                 
+                <hr width="795">
+
+
+             </div>
+
+             <div class="minust">
+                <h2 class="main-title">Minust</h2>
+                <p class="decritpion-minust text"><%= name.introduce %></p>
+
+             </div>
+
+             <hr width="795">
+
+            </section>
+
+            <footer>
+            <div class="kontakt">
+                <h2 class="main-title">Kontakt</h2>
+
+            </div>
+
+            <div class="phone">
+                <ul class="phone-list">
+                    <li>
+                        <span><i class="fa-solid fa-phone"></i></span> <a href="#">+37256242966</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="gmail">
+                <ul class="gmail-list">
+                    <li>
+                        <span><i class="fa-solid fa-envelope"></i></span> <a href="#"><%= name.email %></a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="place">
+                <ul class="place-list"> 
+                    <li>
+                        <span><i class="fa-solid fa-location-dot"></i></span> <a href="#">Tallinn</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="copyright">
+                <span id="copyright">2026 &#169;</span>
+            
+            </div>
+            
+
+
+        </footer>
+     </div>
+        
+    </div>
+    
+    <script src="app.js"></script>
+
+</body>
+</html>
